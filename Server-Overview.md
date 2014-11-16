@@ -44,8 +44,8 @@ More on the concept of the ideas' box http://www.ideas-box.org/en/
   * notices / books export / import (including PMB format support, mainly for migration)
   * books catalogue browsing / searching
 * box content showroom
-* tablet apps description
-* box services description
+  * tablet apps description
+  * box services description
 * entrance API (endpoint for RPIs)
 * box server management:
   * full or per application backup / restore (db, files…)
