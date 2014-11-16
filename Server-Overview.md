@@ -32,10 +32,10 @@ More on the concept of the ideas' box http://www.ideas-box.org/en/
   * must be possible to define custom field *per* box (like refugee number)
   * rights management: members, editors, staff 
 * blog publishing
-* very lite and intuitive admin (search/edit, soft delete, editable: title, subtitle, text, date, author)
-* very simple text management (bold, italic, title 1/2/3, link)
-* picture management
-* video management
+  * very lite and intuitive admin (search/edit, soft delete, editable: title, subtitle, text, date, author)
+  * very simple text management (bold, italic, title 1/2/3, link)
+  * picture management
+  * video management
 * library management
   * book notices creation
   * book specimens creation
