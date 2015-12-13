@@ -1,4 +1,4 @@
-More on the concept of the ideas' box http://www.ideas-box.org/en/
+[More on the concept of the ideas' box](http://www.ideas-box.org/index.php/en/)
 
 # Generic
 
