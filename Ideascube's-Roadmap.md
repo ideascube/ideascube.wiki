@@ -6,6 +6,13 @@ Release version : 0.8xx ?
 
 Content must be easily downloaded and updated. The package manager allow ideascube to access to a catalog  server and browse available content. 
 
+# UI
+
+* create a UI for the package manager.
+* improve the current ui
+
+Designers needed.
+
 # Media center
 Release version : 0.9 
 
