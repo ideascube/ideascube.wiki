@@ -17,6 +17,7 @@ Designers needed.
 Release version : 0.9 
 
 * Adapt media center view for e-readers media-center
+* Add typed media center page
 * More tags available on the media center home page
 * Pull specific content from the media center on the home page
 * Add "browse by language" card in media center
