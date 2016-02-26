@@ -8,17 +8,22 @@ Content must be easily downloaded and updated. The package manager allow ideascu
 
 # UI
 
-* create a UI for the package manager.
-* improve the current ui
+* Create a UI for the package manager.
+* Improve the current UI
 
 Designers needed.
 
 # Media center
 Release version : 0.9 
 
-Main features : e-reader interface, content available directly on the home page..
+* Adapt media center view for e-readers media-center
+* More tags available on the media center home page
+* Pull specific content from the media center on the home page
+* Add "browse by language" card in media center
+* Allow to change number of items per page in media-center
+* Allow to switch from preview to list in media center
+* Loop on a video
 
-All features are described here
 https://github.com/ideascube/ideascube/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.9+label%3Amedia-center
 
 
