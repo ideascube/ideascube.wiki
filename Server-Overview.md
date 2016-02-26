@@ -7,7 +7,7 @@
 
 # System
 
-* Lubuntu is the preferred base
+* Debian Jessie is the preferred base
 * it should be easy to install / reinstall a server from scratch
 * it should be easy to upgrade a server from any point in the history to the last version available
 * allow to reinstall from an hard drive / USB key
@@ -18,7 +18,7 @@
 * allow to take remote control when Internet is ON
 
 ## Deployment and upgrades
-* use a custom Lubuntu distrib?
+* use a custom Debian distrib?
 * use a custom package repository?
 * use Docker?
 
