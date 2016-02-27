@@ -32,7 +32,7 @@ https://github.com/ideascube/ideascube/issues?q=is%3Aopen+is%3Aissue+milestone%3
 
 Release version : -
 
-The content catalog of Ideascube uses the yaml format. However, there other catalog format. There are tons of OPDS content catalogs for instance. Ideascube must be able to read an [opds](https://en.wikipedia.org/wiki/OPDS) catalog.  implementing this in ideascube would allow us to extend drastically the content accessible through ideascube.
+The content catalog of Ideascube uses the yaml format. However, there other catalog format. There are [dozens of OPDS content catalogs](http://wiki.mobileread.com/wiki/OPDS#Online_OPDS_Catalogs). Ideascube must be able to read an [opds](https://en.wikipedia.org/wiki/OPDS) catalog.  implementing this in ideascube would allow us to extend drastically the content accessible through ideascube.
 
 A smart move would be to help the kiwix project to implement the opds standard for the content available as zim format. This will benefit both to ideascube and kiwix projects.
 
