@@ -2,11 +2,13 @@ This is a a rough roadmap for Ideascube. There might be a bias since this road m
 
 # Package manager
 
-Release version : 0.8xx ? 
+Release version / date : asap
 
 Content must be easily downloaded and updated. The package manager allow ideascube to access to a catalog  server and browse available content. 
 
 # UI
+
+Release version / date : june 
 
 * Create a UI for the package manager.
 * Improve the current UI
@@ -14,7 +16,8 @@ Content must be easily downloaded and updated. The package manager allow ideascu
 Designers needed.
 
 # Media center
-Release version : 0.9 
+
+Release version / date : April
 
 * Adapt media center view for e-readers media-center
 * Add typed media center page
@@ -30,6 +33,8 @@ https://github.com/ideascube/ideascube/issues?q=is%3Aopen+is%3Aissue+milestone%3
 
 # OPDS support (read only)
 
+Release version / date : May
+
 Release version : -
 
 The content catalog of Ideascube uses the yaml format. However, there other catalog format. There are [dozens of OPDS content catalogs](http://wiki.mobileread.com/wiki/OPDS#Online_OPDS_Catalogs). Ideascube must be able to read an [opds](https://en.wikipedia.org/wiki/OPDS) catalog.  implementing this in ideascube would allow us to extend drastically the content accessible through ideascube.
@@ -38,6 +43,8 @@ A smart move would be to help the kiwix project to implement the opds standard f
 
 # Metalink
 
+Release version / date : May
+
 **Ideascube content catalog** must implement [Metalink](http://www.metalinker.org/). Metalink is an extensible metadata file format that describes one or more computer files available for download (http, ftp, peer2peer). It specifies files appropriate for the user's language and operating system; facilitates file verification and recovery from data corruption; and lists alternate download sources (mirror URIs). 
 
 * Using metalink will allow a user to continue his or her download even if a content server fails or is disconnected. 
@@ -45,11 +52,13 @@ A smart move would be to help the kiwix project to implement the opds standard f
 * anyone will be able to host content and create mirrors of content
 
 # Zim Index
-Release version : -
+
+Release version / date : ?
 
 Since ideascube use extensively zim files, we need to improve this format to fit our needs. One of the main problem with the zim files is that the indexes are not integrated in the file itself. We need to improve the format and integrate the index within the file. We need this to smooth up the content download and update process.
 
 # Zim creator
-Release version : -
+
+Release version : asap
 
 This is not in ideascube however this is something we need. Since ideascube can read and download zim file, to improve our content catalog we must allow LWB staff and anyone actually to be able to create zim files from any website and in the future. @almet has published https://github.com/almet/zimit. We need a user interface to allow anyone to use it.
