@@ -1,1 +1,1 @@
-Welcome to the ideasbox.lan wiki!
+Have a look at [ideascube' roadmap](booo)
