@@ -36,7 +36,13 @@ The content catalog of Ideascube uses the yaml format. However, there other cata
 
 A smart move would be to help the kiwix project to implement the opds standard for the content available as zim format. This will benefit both to ideascube and kiwix projects.
 
-# Meta link
+# Metalink
+
+**Ideascube content catalog** must implement [Metalink](http://www.metalinker.org/). Metalink is an extensible metadata file format that describes one or more computer files available for download (http, ftp, peer2peer). It specifies files appropriate for the user's language and operating system; facilitates file verification and recovery from data corruption; and lists alternate download sources (mirror URIs). 
+
+* Using metalink will allow a user to continue his or her download even if a content server fails or is disconnected. 
+* Since it's a decentralized approach of storage content, the download cost will stay low even if the volume skyrockets
+* anyone will be able to host content and create mirrors of content
 
 # Zim Index
 Release version : -
