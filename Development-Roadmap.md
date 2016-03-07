@@ -3,7 +3,9 @@ This is a a rough roadmap for Ideascube. There might be a bias since this road m
 
 # Packaging
 
-Configuration file problem
+Configuration file problem : 
+* create 1 main package for the software
+* 1 dependencies package for the configuration files
 
 # Package manager
 
