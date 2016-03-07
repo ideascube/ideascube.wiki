@@ -1,6 +1,23 @@
 This is a a rough roadmap for Ideascube. There might be a bias since this road map is intended to fulfil BSF needs. BSF supports this project. for the collaborative roadmap, have a look at[project's issues](https://github.com/ideascube/ideascube/issues).
 
 
+# Media center
+
+Release version / date : April
+
+* Adapt media center view for e-readers media-center
+* Add typed media center page
+* More tags available on the media center home page
+* Pull specific content from the media center on the home page
+* Add "browse by language" card in media center
+* Allow to change number of items per page in media-center
+* Allow to switch from preview to list in media center
+* Loop on a video
+* Integration with the catalog server
+
+https://github.com/ideascube/ideascube/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.9+label%3Amedia-center
+
+
 # Packaging
 
 Configuration file problem : 
@@ -25,22 +42,6 @@ Designers needed.
 # Analytics
 
  en cours
-
-# Media center
-
-Release version / date : April
-
-* Adapt media center view for e-readers media-center
-* Add typed media center page
-* More tags available on the media center home page
-* Pull specific content from the media center on the home page
-* Add "browse by language" card in media center
-* Allow to change number of items per page in media-center
-* Allow to switch from preview to list in media center
-* Loop on a video
-
-https://github.com/ideascube/ideascube/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.9+label%3Amedia-center
-
 
 # OPDS support (read only)
 
